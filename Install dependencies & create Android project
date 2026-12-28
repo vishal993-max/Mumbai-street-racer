@@ -1,0 +1,10 @@
+      - name: Install dependencies & create Android project
+        run: |
+          if [ ! -d "www" ]; then
+            mkdir -p www
+            cp index.html www/index.html
+          fi
+          npm install
+          npx cap add android
+          npx cap sync android
+          
