@@ -1,0 +1,8 @@
+{
+  "appId": "com.mumbaistreetracer.game",
+  "appName": "Mumbai Street Racer",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
